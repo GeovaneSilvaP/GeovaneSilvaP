@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=006CF7&height=120&section=header&text=Geovane%20Silva&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer&descSize=20&descAlignY=65&descColor=c8e0ff" />
 
-<a href="https://www.linkedin.com/in/geovane-silva-6316aa367" target="_blank">
+<a href="https://www.linkedin.com/in/geovanesilvap/" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="mailto:geovanesil45sil@gmail.com" target="_blank">
